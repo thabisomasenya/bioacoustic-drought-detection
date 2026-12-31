@@ -84,7 +84,8 @@ Paired 5-fold CV on identical folds ranked the 1D CNN first on every metric:
 - corrected p = 0.27, so the lead is not significant.
 
 **Decision.** The report claims the 1D CNN is at least as good as the spectrogram design, with a
-consistent but statistically unconfirmed edge. It is significantly better than the LSTM. No model
+consistent but statistically unconfirmed edge. It beats the LSTM in every fold: macro-F1
+p = 0.028, balanced accuracy p = 0.015, ROC-AUC p = 0.059 (pooled bootstrap interval excludes zero). No model
 was altered after its test results were seen.
 *(evidence: `artifacts/comparison/cv_comparison.csv`, `cv_paired_differences.csv`,
 `oof_paired_bootstrap_auc.csv`)*
